@@ -5,7 +5,7 @@ go 1.26.7
 toolchain go1.27.1
 
 require (
-	github.com/oapi-codegen/runtime v1.9.1
+	github.com/oapi-codegen/runtime v1.10.0
 	github.com/stretchr/testify v1.12.1
 )
 
